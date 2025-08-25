@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "484330416604",
+    "project_id": "balloonix-time",
+    "storage_bucket": "balloonix-time.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:484330416604:android:f75571a0bde81508c0c719",
+        "android_client_info": {
+          "package_name": "com.baallooniixttimee"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB0r7cIrmMa2qSFZPinOXD1Ue0Y2MIVQtA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:484330416604:android:77d809c1a9b8c50bc0c719",
+        "android_client_info": {
+          "package_name": "com.balloonixxxchikennrise"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB0r7cIrmMa2qSFZPinOXD1Ue0Y2MIVQtA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
